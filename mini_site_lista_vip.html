@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista VIP - Black Friday Concurseiro ON</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #000814, #001d3d);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+    .container {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 40px;
+      width: 90%;
+      max-width: 520px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    }
+    h1 {
+      color: #FFD60A;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+    p {
+      color: #e0e0e0;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    .btn {
+      background: #FFD60A;
+      color: #000;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+    }
+    .btn:hover {
+      background: #ffc300;
+      transform: scale(1.05);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, select {
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      font-size: 15px;
+      outline: none;
+    }
+    label {
+      text-align: left;
+      font-size: 14px;
+      color: #ccc;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Lista VIP - Black Friday Concurseiro ON</h1>
+    <p>Quer ser o primeiro a receber os descontos e bônus exclusivos da nossa Black Friday?</p>
+    <form>
+      <label>Qual concurso você mais quer passar?</label>
+      <select required>
+        <option value="">Selecione</option>
+        <option>TRT</option>
+        <option>TJ-RS</option>
+        <option>TJ-SP</option>
+        <option>Outro</option>
+      </select>
+
+      <label>Quanto tempo você estuda para concursos?</label>
+      <select required>
+        <option value="">Selecione</option>
+        <option>Começando agora</option>
+        <option>Menos de 1 ano</option>
+        <option>Mais de 1 ano</option>
+        <option>Já fui aprovado</option>
+      </select>
+
+      <label>O que mais te impede hoje de alcançar a aprovação?</label>
+      <select required>
+        <option value="">Selecione</option>
+        <option>Falta de tempo</option>
+        <option>Falta de foco</option>
+        <option>Falta de estratégia</option>
+        <option>Falta de material certo</option>
+      </select>
+
+      <input type="text" placeholder="Seu nome completo" required>
+      <input type="email" placeholder="Seu melhor e-mail" required>
+      <input type="tel" placeholder="Seu WhatsApp com DDD" required>
+
+      <button class="btn" type="submit">Quero entrar na lista VIP</button>
+    </form>
+  </div>
+</body>
+</html>
